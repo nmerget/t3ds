@@ -69,8 +69,8 @@ importers:
         specifier: 5.8.2
         version: 5.8.2
       intlayer:
-        specifier: 9.8.0
-        version: 9.8.0(react@19.3.1)(typescript@6.0.3)(zod@4.4.3)
+        specifier: 9.9.3
+        version: 9.9.3(zod@4.4.3)
       lucide-react:
         specifier: 1.17.0
         version: 1.17.0(react@19.3.1)
@@ -84,8 +84,8 @@ importers:
         specifier: 19.3.1
         version: 19.3.1(react@19.3.1)
       react-intlayer:
-        specifier: 9.8.0
-        version: 9.8.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 9.9.3
+        version: 9.9.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.4.3)
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -145,8 +145,8 @@ importers:
         specifier: 8.3.8
         version: 8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.22.4)
       vite-intlayer:
-        specifier: 9.8.0
-        version: 9.8.0(@babel/core@7.29.16)(react@19.3.1)(typescript@6.0.3)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.22.4))(zod@4.4.3)
+        specifier: 9.9.3
+        version: 9.9.3(@babel/core@7.29.16)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.22.4))(zod@4.4.3)
       vite-plugin-pwa:
         specifier: 2.0.0
         version: 2.0.0(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.22.4))(workbox-build@7.4.0(@types/babel__core@7.20.5))(workbox-window@7.4.1)
@@ -234,16 +234,16 @@ packages:
     resolution: {integrity: sha512-qK40pOeReBJY7B0JX6CCIfauMLAa0IlvuVYJ+aZBYLVJwmNUTvsQcEu0En9hVMmNjeSUSQYwvpi1JgXn5imIQw==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/core@8.1.2':
-    resolution: {integrity: sha512-xqDajHAAOjklW5UtWzFd9vSmlQ16+emgGi0HsyDQFGRQWZ/GjuwCoYGC3PnHxspmOR+HJBzDIOkMxNq/VvC98w==}
+  '@babel/core@8.1.3':
+    resolution: {integrity: sha512-kcHuFAOr6mQDd9acrkBd138f+HzIjFmhPAP3yMKL+M3/ncMEYjd3JKvdK7G+b1FR9tc0uhzo9PqgXMtLIL/qzg==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/generator@7.29.16':
     resolution: {integrity: sha512-yRtddtrcYdLJt0l70aP7usb2YpMHNXAdAvJW2hXdka5boR4vKMS/F5BTR5sULkbht9xPk/EKzbY2mCczMutZqQ==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/generator@8.1.2':
-    resolution: {integrity: sha512-tAjURz1NaCZGtdG3hB6gjaIeTVo4XFD4TnbqIEneADVJ1Jpt2NxhPBAjbhius8ulUG5b/P2b56ec1ClJZa2aBQ==}
+  '@babel/generator@8.1.3':
+    resolution: {integrity: sha512-lfUz17Qtr+EinAoqyK1+4J5F0GtgsZjXktM5o+QXWM8KRUOauR/WuwBHWGU/aaSp4FI99M7rj6kg851XYWDvmQ==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/helper-annotate-as-pure@7.29.7':
@@ -368,8 +368,8 @@ packages:
     engines: {node: '>=6.0.0'}
     hasBin: true
 
-  '@babel/parser@8.1.2':
-    resolution: {integrity: sha512-ZDKU7vaX0VORd2BhaO+3FKr/30TKjbUy3SMZcydiPngnAb+MesgUoh5SJcE5EwEyBj14M5J6fK56GuBqvYmOpw==}
+  '@babel/parser@8.1.3':
+    resolution: {integrity: sha512-v3ck2WN7jn8gEJlEfIDEwTM8dCBjOac1CZjolvB6/r0O1ome6E7xS2cDQEOQqESRQZWWrLrhnjxD0qjmZ8QBgg==}
     engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
@@ -776,17 +776,13 @@ packages:
     resolution: {integrity: sha512-a16ah9dTLOLUq5BL7NElJ7keefg/276vgfTfExDf1PizddYboqRnQXDTooVPb0VArIqrKe8KLlghnTxlZFEZtQ==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/traverse@8.1.2':
-    resolution: {integrity: sha512-J8OoydypQO6HGgRYiiHPMj0iBfz2XpSm5hkmd0+OEHWgQFzYL8TEvYq2y4Gu8vxRCa7g06BilFZ0Imiye5jzzg==}
+  '@babel/traverse@8.1.3':
+    resolution: {integrity: sha512-Mil7E37zLel1sjGwcgAF0wn8tbTJp3LLVMb0fqgDxWJJm52NXBv3MJaqmNOp76qzInY/0uDH3rSZfl3BqCjHiw==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/types@7.29.15':
     resolution: {integrity: sha512-/XKpKDakL//LZ66bq1XsZOswuqeI5MZqPLDu18o3XdkU1fNJ7bdPtzgnc4ZNS+bBGHV0FJG8jjb8SwcC3nNVQQ==}
     engines: {node: '>=6.9.0'}
-
-  '@babel/types@8.1.2':
-    resolution: {integrity: sha512-uXt6qt2f5G61jZwNIzK1RKu7l5Xjt1VXtPPOGuVveha9fxbx0QM94U1kM4pFZKTRLjWK+X8vmwjwbIemJjiQTA==}
-    engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/types@8.1.3':
     resolution: {integrity: sha512-eBREGwDHRPHtdsg44t071GE2KRDEuJrf0J2uT5/qvJPB2+pfPZOKlx93dMZOFkE7QW5G0JWoczySD7a01Jf0iw==}
@@ -1203,70 +1199,70 @@ packages:
     resolution: {integrity: sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==}
     engines: {node: '>=18.18'}
 
-  '@intlayer/analytics@9.8.0':
-    resolution: {integrity: sha512-sybtv6DE+q6cQIUzWRqJAm+3ivMCfPYzV+QYQyOiW4d0eC3aqYB3jZ5lET8r25W1qVW7BKihkZ4kZAhxS+BzrA==}
+  '@intlayer/analytics@9.9.3':
+    resolution: {integrity: sha512-5/C++RXQHIpOqcNHhtVsHuN9JewzSRx67jCq02V+6baykpxPUvyvpZP9frqHagtfRxlx+UtTS88byJx4Y01QfQ==}
     engines: {node: '>=14.18'}
 
-  '@intlayer/api@9.8.0':
-    resolution: {integrity: sha512-hCRsJlcGheZe7/a5d7lq4hvFAjKzCFk5HQUB4llPhkmGQ3/yEVMjwBG3gBd+2SUgO6VZc1b5blW/fR+Duf9tlw==}
+  '@intlayer/api@9.9.3':
+    resolution: {integrity: sha512-YCy5m0r6jrxKoWkQ6EHHXpbVbwwxspb3VOnS3RsysaHQ9/9/81bEXtHWqdHdHiayF6q4zWhO3ckRBDaSZg6irQ==}
     engines: {node: '>=14.18'}
 
-  '@intlayer/babel@9.8.0':
-    resolution: {integrity: sha512-iNmsJ1zml/Noq23EFckIabWg/YGAW03b64ijj9dRQCeHy+X+DRT26yig+V9T3KimZh+sYImOvuVq2aurpKPyoQ==}
+  '@intlayer/babel@9.9.3':
+    resolution: {integrity: sha512-3nPo7GL6D1wlGk59YEev4HFp0z3LpC4rg26M6UBhIQbYOtKTvGmsI9tQyaE9EZ5YZEtNB0qjAwDL4myLV/IyKA==}
     engines: {node: '>=14.18'}
     peerDependencies:
-      '@intlayer/svelte-compiler': 9.8.0
-      '@intlayer/vue-compiler': 9.8.0
+      '@intlayer/svelte-compiler': 9.9.3
+      '@intlayer/vue-compiler': 9.9.3
     peerDependenciesMeta:
       '@intlayer/svelte-compiler':
         optional: true
       '@intlayer/vue-compiler':
         optional: true
 
-  '@intlayer/backend-contract@9.8.0':
-    resolution: {integrity: sha512-Wk5WTpj6z2ui8LVk/UpjeEhuf4W6r6LUTrr3mt5lGX4IFDLlxX61ovJt5+O7u6pfwGCrCQYqdCU3h5y0fymm8w==}
+  '@intlayer/backend-contract@9.9.3':
+    resolution: {integrity: sha512-9LXb/8k08sgtCw33eXvAcIu+zPMQwo727an9i01KpQp0C55hZ3+x1mnCVyQcRsG0KGjZk315YsVnxS+CScKbAA==}
     engines: {node: '>=14.18'}
-
-  '@intlayer/cli@9.8.0':
-    resolution: {integrity: sha512-eZUhDPO8HTVvEnWcsJLKtD2lw2XNtDV8E93u9/js0SoRa2HjJRxYKn8DYORnz5W51V/7LkSoqP8XWvzc2dbOaA==}
     peerDependencies:
-      '@intlayer/ai': 9.8.0
+      zod: ^4.0.0
+    peerDependenciesMeta:
+      zod:
+        optional: true
+
+  '@intlayer/cli@9.9.3':
+    resolution: {integrity: sha512-/tAgZdjwQaVKEA1XG/X4fKAQ5JHzBmLs6hzCvOS+o98xWvf6V8S3KJS3BEtX/x+QXRN3WdW2DMzJDQ6jngICSQ==}
+    peerDependencies:
+      '@intlayer/ai': 9.9.3
     peerDependenciesMeta:
       '@intlayer/ai':
         optional: true
 
-  '@intlayer/config@9.8.0':
-    resolution: {integrity: sha512-cFsfb1PZ1dfJMTF+YSUvbnQBm/9TAibLIhmxV3s5U2afF26oxsFveA8zhcwND7C97gqZpTJb97O6JUckGW3Qsg==}
+  '@intlayer/config@9.9.3':
+    resolution: {integrity: sha512-HVa8Fm78o2QyoyR7XhiGKJRcUCQS/ioDumj3fG+xqU9eXPHBXG9+IKrWUGRGZqmOOzy6mQWcizLG0vFlldbXTQ==}
+    engines: {node: '>=14.18'}
+
+  '@intlayer/core@9.9.3':
+    resolution: {integrity: sha512-EL/rNwggkpoPbjDuskm6mLNZSPLzQ6nmvOlU0fRCAcTZDgK+7f/PL+UYtAV2jjl0PhqXmVDrZCo4RmbAqysw0g==}
+    engines: {node: '>=14.18'}
+
+  '@intlayer/dictionaries-entry@9.9.3':
+    resolution: {integrity: sha512-G96fxkyGbXEeT5MPcOrbzG5bWkAC6B+BS2T+5S1+55t4ZYlHDSx7kCh9LFEWPCKfISyFUp8xScf1t002qWXRvg==}
+    engines: {node: '>=14.18'}
+
+  '@intlayer/editor@9.9.3':
+    resolution: {integrity: sha512-WxPvKH+7UJMbYhs26NQatRIWUkKIHhtJzxMLyL9Q4qX8aWMxE6Dga7FIKDzxZ/va3L1+dMGuVmLYBLp328ZVKw==}
+    engines: {node: '>=14.18'}
+
+  '@intlayer/engine@9.9.3':
+    resolution: {integrity: sha512-+LPeOOJEEDRGzG5SLG4Iu6LBB0rcU75I7RiO6m5koWtThIXWnlrg7KvOwi+6L1VXYHadCoWv6KUmAICm+AaFQQ==}
     engines: {node: '>=14.18'}
     peerDependencies:
-      react: '>=16.0.0'
-    peerDependenciesMeta:
-      react:
-        optional: true
-
-  '@intlayer/core@9.8.0':
-    resolution: {integrity: sha512-C2mQQCADx8rHkSF5FhaT2RdbAYpGAijZxQT1q8KnQEgMT4SLT/+wBF4FC0/GkEbx5eevD2zUxlPBm4A3BPgTSw==}
-    engines: {node: '>=14.18'}
-
-  '@intlayer/dictionaries-entry@9.8.0':
-    resolution: {integrity: sha512-LUKzREVqGbFqoRBCEAEoAOekfEuWrSaQtFwxUXYG44Bdz9Q5JxURlQpsMJZXSHJRkcU7+Msc5zumjzZA78Xv0Q==}
-    engines: {node: '>=14.18'}
-
-  '@intlayer/editor@9.8.0':
-    resolution: {integrity: sha512-yVrDo3PzFXWiEMFUFhtzFaHYfckuEoH+Yk1yCnkMhH4ndWoWEItzHIp23UB7NT61jL37Q7XDAfKE9TqgFX7Xug==}
-    engines: {node: '>=14.18'}
-
-  '@intlayer/engine@9.8.0':
-    resolution: {integrity: sha512-ijztzTuf86408DRh6+ePw+xPVqQByUFrkRtsRYWTHIZjAaLT6NfchyiDCDkY2avsiWYfIF3PKEYE4f2hlRL8uA==}
-    engines: {node: '>=14.18'}
-    peerDependencies:
-      '@intlayer/babel': 9.8.0
+      '@intlayer/babel': 9.9.3
     peerDependenciesMeta:
       '@intlayer/babel':
         optional: true
 
-  '@intlayer/types@9.8.0':
-    resolution: {integrity: sha512-CTssds1ftKtlcG09SCYHKQkt2aUWjGQ68qbVOhO4B5nrxRyb4rPfxNnEKXVRkNFzG97gFpIcStXQTu/thzNxhw==}
+  '@intlayer/types@9.9.3':
+    resolution: {integrity: sha512-bwQrSPb5Q3PKlrmOtHzKa1MzC+/afeDuGVzyoK9hsO1LbKQcL4mlplYw5P/BLx8TKKnAj9dY11ZDDR8IhUKSKA==}
     engines: {node: '>=14.18'}
     peerDependencies:
       '@ai-sdk/alibaba': '*'
@@ -2066,8 +2062,8 @@ packages:
   '@simple-git/args-pathspec@1.0.4':
     resolution: {integrity: sha512-EtMX6XjRWSastG2SdkmSQByPtJ9dx/NIjnHbpQPCYt62j4RmSx5rgLTGpw0YCjF5h191gZOmBfheOT23cRSFdw==}
 
-  '@simple-git/argv-parser@2.0.1':
-    resolution: {integrity: sha512-M++IaVWrN+vYalilOHfwvT2IL3wYZtVEBQpmX6DLSOJLtxbZ+SUeIDE3IiPogzhPACLajwtxfa5rp+ZX1FczzQ==}
+  '@simple-git/argv-parser@3.0.0':
+    resolution: {integrity: sha512-MhLm6/9J7PiVZghJnaJG4tOc+rTotsSINJkjbUqZA7lYmYklOXdk+d0UZ8Pm8WFcMuxafx3oSUIYYYnPY92GTQ==}
 
   '@surma/rollup-plugin-off-main-thread@2.2.3':
     resolution: {integrity: sha512-lR8q/9W7hZpMWweNiAKU7NQerBnzQQLvi8qnTDU/fxItPhtZVMbPV3lbCwjhIlNBe9Bbr5V+KHshvWmVSG9cxQ==}
@@ -2429,6 +2425,9 @@ packages:
 
   '@types/chai@5.2.3':
     resolution: {integrity: sha512-Mw558oeA9fFbv65/y4mHtXDs9bPnFMZAL/jxdPFUpOHHIXX91mcgEHbS5Lahr+pwZFR8A7GQleRWeI6cGFC2UA==}
+
+  '@types/convert-source-map@2.0.3':
+    resolution: {integrity: sha512-ag0BfJLZf6CQz8VIuRIEYQ5Ggwk/82uvTQf27RcpyDNbY0Vw49LIPqAxk5tqYfrCs9xDaIMvl4aj7ZopnYL8bA==}
 
   '@types/deep-eql@4.0.2':
     resolution: {integrity: sha512-c9h9dVVMigMPc4bwTvC5dxqtqJZwQPePsWjPlpSOnojbor6pGqdk541lfA7AqFQr5pB1BRdq0juY9db81BwyFw==}
@@ -3709,8 +3708,8 @@ packages:
     resolution: {integrity: sha512-4gd7VpWNQNB4UKKCFFVcp1AVv+FMOgs9NKzjHKusc8jTMhd5eL1NqQqOpE0KzMds804/yHlglp3uxgluOqAPLw==}
     engines: {node: '>= 0.4'}
 
-  intlayer@9.8.0:
-    resolution: {integrity: sha512-q48PJss2m/nKURO1BrHNdwcImrabo5nJLZstrLev6AP34UaKv0cpZfLg1Dy2B5s9b90DqPzdMQ7rcpVXPw4s5w==}
+  intlayer@9.9.3:
+    resolution: {integrity: sha512-1XNQge1P3JOhdZlaWR3b4AItvlyMcEXIpzEFLLmqrvJeM/TJwzAIkkT40G23bj54mrgMd7QcOVPLQh7bgOBjeQ==}
     engines: {node: '>=14.18'}
     hasBin: true
 
@@ -3932,8 +3931,8 @@ packages:
   js-cookie@3.0.8:
     resolution: {integrity: sha512-yeJd4aNAdYZQjaon2bpD/Gb0B/omw7HQOsynXXcOiWVCacbBcPlgn8S/d1X6blFSaHao7ozqtW7NZW19xpCtIw==}
 
-  js-tokens@10.0.0:
-    resolution: {integrity: sha512-lM/UBzQmfJRo9ABXbPWemivdCW8V2G8FHaHdypQaIy523snUjog0W71ayWXTjiR+ixeMyVHN2XcpnTd/liPg/Q==}
+  js-tokens@10.0.2:
+    resolution: {integrity: sha512-DXL98F5NsFBwDz7kcb4UUlrg9ePDgBCPjK4inUYi5gahxsTrKNW8Oh6F3WAuh7hntbP41EL/DkUYccRsDfLQLQ==}
 
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
@@ -4539,8 +4538,8 @@ packages:
     peerDependencies:
       react: ^19.3.1
 
-  react-intlayer@9.8.0:
-    resolution: {integrity: sha512-5/CgguDVYoTfhBKFMq3CpsuLa1muMZHi/8hdQ8YnObeMow10SUYgUTEPrrnEvrhXSGlaXdcnUl0DwmD934TBgg==}
+  react-intlayer@9.9.3:
+    resolution: {integrity: sha512-oXnpruBBF/WYXNl9YcexSJ7tSWTAHwU1Qh+MKPoBBZV8rxvPLk4D0yzPDIrrnkrzhF0Cg6eGgF5vV1Lwx9ogOw==}
     engines: {node: '>=14.18'}
     peerDependencies:
       react: '>=16.0.0'
@@ -4560,8 +4559,8 @@ packages:
     resolution: {integrity: sha512-Kko+Y5XQ6fM+Ce3dq3m9YGxnacYZYl9cA1wZjaF3Vbry2L3i1qVg8+CAgNPsXRArPMUMCaOR7oa9Nqntc43JKA==}
     engines: {node: '>= 20.19.0'}
 
-  recast@0.24.0:
-    resolution: {integrity: sha512-dN08tw9Kl2i8oDBy16NhxBh6qOqsEqmGYpX1xaxPmgz6/6ukopSuysLfvLbieuDMY57jEz6eTmNz6lqH54kuqQ==}
+  recast@0.24.3:
+    resolution: {integrity: sha512-2h8jQB0mhpO1LQu/FO9w6QV9+zGi+inBPiTa2yzSr74/yEL1g+vwodmDallpTojoqQhmtveaUONF62vI4OReMg==}
     engines: {node: '>= 22'}
 
   reflect.getprototypeof@1.0.10:
@@ -4750,8 +4749,8 @@ packages:
     resolution: {integrity: sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==}
     engines: {node: '>=14'}
 
-  simple-git@4.0.2:
-    resolution: {integrity: sha512-l0sIsv9VrPwovKELFDBOj/lhmIcbMvxBk2B+hRhsMM4/VL3gKtuZvYnBNixVo+N/0HnqQx2cBdLvxnAbygHpqA==}
+  simple-git@4.1.0:
+    resolution: {integrity: sha512-FZJESy4Vxahk4eOadmRsWF5TjhCrfpDP563j8jAMbMEi/phIHPDgzN/tDkRIZ2GyQdLKEeXMPXqA8hhWjAdQZA==}
 
   sisteransi@2.0.0:
     resolution: {integrity: sha512-2WCqLdt12eN6ehLI50S2/ZxoowXU3DD1KVPRyVP0WEsFahrGZZmCdq1K59qjJljMRIDTwx1D9YaRK+hDneBUMg==}
@@ -5226,13 +5225,13 @@ packages:
     resolution: {integrity: sha512-u4J1hr6Y+C/hit34GwL3eIcUf3wngT8TlYUjK7tk0jxydKLAq3sYvifjdTDA6U3KCKRcQCQDGf/srjxfZF3l7g==}
     engines: {node: '>=18.12.0'}
 
-  vite-intlayer@9.8.0:
-    resolution: {integrity: sha512-ZqH6BXnJzoS2uGOWyLZMzFcVH6pA7hdR0VmnQm8fejfrbIMl/mf8N7/ss9Qb9qOshwn/gWGVutiKQyKGCE1lcw==}
+  vite-intlayer@9.9.3:
+    resolution: {integrity: sha512-kg/C49HdeTjR14wtWhul+VFdyNsBVQ6qd/YaZ8YKbIsHpa0nzQpPv4bTmSPG/Hd8YyZMVoPmaa80ShEORXQpOw==}
     engines: {node: '>=14.18'}
     peerDependencies:
       '@babel/core': '>=6.0.0'
-      '@intlayer/svelte-compiler': 9.8.0
-      '@intlayer/vue-compiler': 9.8.0
+      '@intlayer/svelte-compiler': 9.9.3
+      '@intlayer/vue-compiler': 9.9.3
       h3: '>=1.0.0'
       vite: '>=4.0.0'
     peerDependenciesMeta:
@@ -5529,12 +5528,6 @@ packages:
     peerDependencies:
       zod: ^3.25.28 || ^4
 
-  zod-to-ts@2.1.0:
-    resolution: {integrity: sha512-jZP1GokTqR99FLmtGU+B9acjD9u/R++b++Vxe1sWpBQDd82/9/j5LyLZZ7/Oy3h2nxcz5NihikgX4D0hhdu3+g==}
-    peerDependencies:
-      typescript: ^5 || ^6
-      zod: ^3.25.0 || ^4.0.0
-
   zod@3.25.76:
     resolution: {integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==}
 
@@ -5564,7 +5557,7 @@ snapshots:
   '@babel/code-frame@8.0.6':
     dependencies:
       '@babel/helper-validator-identifier': 8.0.6
-      js-tokens: 10.0.0
+      js-tokens: 10.0.2
 
   '@babel/compat-data@7.29.7': {}
 
@@ -5590,16 +5583,17 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/core@8.1.2':
+  '@babel/core@8.1.3':
     dependencies:
       '@babel/code-frame': 8.0.6
-      '@babel/generator': 8.1.2
+      '@babel/generator': 8.1.3
       '@babel/helper-compilation-targets': 8.0.7
       '@babel/helpers': 8.1.4
-      '@babel/parser': 8.1.2
+      '@babel/parser': 8.1.3
       '@babel/template': 8.1.2
-      '@babel/traverse': 8.1.2
+      '@babel/traverse': 8.1.3
       '@babel/types': 8.1.3
+      '@types/convert-source-map': 2.0.3
       '@types/gensync': 1.0.5
       convert-source-map: 2.0.0
       empathic: 2.1.0
@@ -5617,9 +5611,9 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       jsesc: 3.1.0
 
-  '@babel/generator@8.1.2':
+  '@babel/generator@8.1.3':
     dependencies:
-      '@babel/parser': 8.1.2
+      '@babel/parser': 8.1.3
       '@babel/types': 8.1.3
       '@jridgewell/gen-mapping': 0.4.0-beta.0
       '@jridgewell/trace-mapping': 0.3.31
@@ -5711,9 +5705,9 @@ snapshots:
 
   '@babel/helper-plugin-utils@7.29.7': {}
 
-  '@babel/helper-plugin-utils@8.0.1(@babel/core@8.1.2)':
+  '@babel/helper-plugin-utils@8.0.1(@babel/core@8.1.3)':
     dependencies:
-      '@babel/core': 8.1.2
+      '@babel/core': 8.1.3
 
   '@babel/helper-remap-async-to-generator@7.29.7(@babel/core@7.29.16)':
     dependencies:
@@ -5774,7 +5768,7 @@ snapshots:
     dependencies:
       '@babel/types': 7.29.15
 
-  '@babel/parser@8.1.2':
+  '@babel/parser@8.1.3':
     dependencies:
       '@babel/types': 8.1.3
 
@@ -5835,10 +5829,10 @@ snapshots:
       '@babel/core': 7.29.16
       '@babel/helper-plugin-utils': 7.29.7
 
-  '@babel/plugin-syntax-jsx@8.0.1(@babel/core@8.1.2)':
+  '@babel/plugin-syntax-jsx@8.0.1(@babel/core@8.1.3)':
     dependencies:
-      '@babel/core': 8.1.2
-      '@babel/helper-plugin-utils': 8.0.1(@babel/core@8.1.2)
+      '@babel/core': 8.1.3
+      '@babel/helper-plugin-utils': 8.0.1(@babel/core@8.1.3)
 
   '@babel/plugin-syntax-unicode-sets-regex@7.18.6(@babel/core@7.29.16)':
     dependencies:
@@ -6276,7 +6270,7 @@ snapshots:
   '@babel/template@8.1.2':
     dependencies:
       '@babel/code-frame': 8.0.6
-      '@babel/parser': 8.1.2
+      '@babel/parser': 8.1.3
       '@babel/types': 8.1.3
 
   '@babel/traverse@7.29.16':
@@ -6291,12 +6285,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/traverse@8.1.2':
+  '@babel/traverse@8.1.3':
     dependencies:
       '@babel/code-frame': 8.0.6
-      '@babel/generator': 8.1.2
+      '@babel/generator': 8.1.3
       '@babel/helper-globals': 8.0.6
-      '@babel/parser': 8.1.2
+      '@babel/parser': 8.1.3
       '@babel/template': 8.1.2
       '@babel/types': 8.1.3
       obug: 3.0.0
@@ -6305,11 +6299,6 @@ snapshots:
     dependencies:
       '@babel/helper-string-parser': 7.29.15
       '@babel/helper-validator-identifier': 7.29.7
-
-  '@babel/types@8.1.2':
-    dependencies:
-      '@babel/helper-string-parser': 8.1.3
-      '@babel/helper-validator-identifier': 8.0.6
 
   '@babel/types@8.1.3':
     dependencies:
@@ -6574,11 +6563,11 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
-  '@intlayer/analytics@9.8.0(react@19.3.1)':
+  '@intlayer/analytics@9.9.3(zod@4.4.3)':
     dependencies:
-      '@intlayer/config': 9.8.0(react@19.3.1)
-      '@intlayer/core': 9.8.0(react@19.3.1)
-      '@intlayer/types': 9.8.0
+      '@intlayer/config': 9.9.3
+      '@intlayer/core': 9.9.3(zod@4.4.3)
+      '@intlayer/types': 9.9.3
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
       - '@ai-sdk/amazon-bedrock'
@@ -6595,14 +6584,14 @@ snapshots:
       - '@ai-sdk/openai-compatible'
       - '@ai-sdk/togetherai'
       - '@openrouter/ai-sdk-provider'
-      - react
+      - zod
     optional: true
 
-  '@intlayer/api@9.8.0(react@19.3.1)':
+  '@intlayer/api@9.9.3(zod@4.4.3)':
     dependencies:
-      '@intlayer/backend-contract': 9.8.0
-      '@intlayer/config': 9.8.0(react@19.3.1)
-      '@intlayer/types': 9.8.0
+      '@intlayer/backend-contract': 9.9.3(zod@4.4.3)
+      '@intlayer/config': 9.9.3
+      '@intlayer/types': 9.9.3
       defu: 6.1.7
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
@@ -6620,46 +6609,45 @@ snapshots:
       - '@ai-sdk/openai-compatible'
       - '@ai-sdk/togetherai'
       - '@openrouter/ai-sdk-provider'
-      - react
-
-  '@intlayer/babel@9.8.0(react@19.3.1)(typescript@6.0.3)(zod@4.4.3)':
-    dependencies:
-      '@babel/core': 8.1.2
-      '@babel/generator': 8.1.2
-      '@babel/parser': 8.1.2
-      '@babel/plugin-syntax-jsx': 8.0.1(@babel/core@8.1.2)
-      '@babel/traverse': 8.1.2
-      '@babel/types': 8.1.2
-      '@intlayer/config': 9.8.0(react@19.3.1)
-      '@intlayer/core': 9.8.0(react@19.3.1)
-      '@intlayer/dictionaries-entry': 9.8.0(react@19.3.1)
-      '@intlayer/engine': 9.8.0(@intlayer/babel@9.8.0(react@19.3.1)(typescript@6.0.3)(zod@4.4.3))(react@19.3.1)(typescript@6.0.3)(zod@4.4.3)
-      '@intlayer/types': 9.8.0
-    transitivePeerDependencies:
-      - '@ai-sdk/alibaba'
-      - '@ai-sdk/amazon-bedrock'
-      - '@ai-sdk/anthropic'
-      - '@ai-sdk/deepseek'
-      - '@ai-sdk/fireworks'
-      - '@ai-sdk/google'
-      - '@ai-sdk/google-vertex'
-      - '@ai-sdk/groq'
-      - '@ai-sdk/huggingface'
-      - '@ai-sdk/mistral'
-      - '@ai-sdk/moonshotai'
-      - '@ai-sdk/openai'
-      - '@ai-sdk/openai-compatible'
-      - '@ai-sdk/togetherai'
-      - '@openrouter/ai-sdk-provider'
-      - react
-      - supports-color
-      - typescript
       - zod
 
-  '@intlayer/backend-contract@9.8.0':
+  '@intlayer/babel@9.9.3(zod@4.4.3)':
     dependencies:
-      '@intlayer/types': 9.8.0
-      zod: 4.6.7
+      '@babel/core': 8.1.3
+      '@babel/generator': 8.1.3
+      '@babel/parser': 8.1.3
+      '@babel/plugin-syntax-jsx': 8.0.1(@babel/core@8.1.3)
+      '@babel/traverse': 8.1.3
+      '@babel/types': 8.1.3
+      '@intlayer/config': 9.9.3
+      '@intlayer/core': 9.9.3(zod@4.4.3)
+      '@intlayer/dictionaries-entry': 9.9.3(zod@4.4.3)
+      '@intlayer/engine': 9.9.3(@intlayer/babel@9.9.3(zod@4.4.3))(zod@4.4.3)
+      '@intlayer/types': 9.9.3
+    transitivePeerDependencies:
+      - '@ai-sdk/alibaba'
+      - '@ai-sdk/amazon-bedrock'
+      - '@ai-sdk/anthropic'
+      - '@ai-sdk/deepseek'
+      - '@ai-sdk/fireworks'
+      - '@ai-sdk/google'
+      - '@ai-sdk/google-vertex'
+      - '@ai-sdk/groq'
+      - '@ai-sdk/huggingface'
+      - '@ai-sdk/mistral'
+      - '@ai-sdk/moonshotai'
+      - '@ai-sdk/openai'
+      - '@ai-sdk/openai-compatible'
+      - '@ai-sdk/togetherai'
+      - '@openrouter/ai-sdk-provider'
+      - supports-color
+      - zod
+
+  '@intlayer/backend-contract@9.9.3(zod@4.4.3)':
+    dependencies:
+      '@intlayer/types': 9.9.3
+    optionalDependencies:
+      zod: 4.4.3
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
       - '@ai-sdk/amazon-bedrock'
@@ -6677,16 +6665,16 @@ snapshots:
       - '@ai-sdk/togetherai'
       - '@openrouter/ai-sdk-provider'
 
-  '@intlayer/cli@9.8.0(react@19.3.1)(typescript@6.0.3)(zod@4.4.3)':
+  '@intlayer/cli@9.9.3(zod@4.4.3)':
     dependencies:
       '@clack/prompts': 1.9.0
-      '@intlayer/api': 9.8.0(react@19.3.1)
-      '@intlayer/babel': 9.8.0(react@19.3.1)(typescript@6.0.3)(zod@4.4.3)
-      '@intlayer/config': 9.8.0(react@19.3.1)
-      '@intlayer/core': 9.8.0(react@19.3.1)
-      '@intlayer/dictionaries-entry': 9.8.0(react@19.3.1)
-      '@intlayer/engine': 9.8.0(@intlayer/babel@9.8.0(react@19.3.1)(typescript@6.0.3)(zod@4.4.3))(react@19.3.1)(typescript@6.0.3)(zod@4.4.3)
-      '@intlayer/types': 9.8.0
+      '@intlayer/api': 9.9.3(zod@4.4.3)
+      '@intlayer/babel': 9.9.3(zod@4.4.3)
+      '@intlayer/config': 9.9.3
+      '@intlayer/core': 9.9.3(zod@4.4.3)
+      '@intlayer/dictionaries-entry': 9.9.3(zod@4.4.3)
+      '@intlayer/engine': 9.9.3(@intlayer/babel@9.9.3(zod@4.4.3))(zod@4.4.3)
+      '@intlayer/types': 9.9.3
       commander: 15.1.0
       enquirer: 2.4.1
       eventsource: 5.1.5
@@ -6709,21 +6697,17 @@ snapshots:
       - '@intlayer/svelte-compiler'
       - '@intlayer/vue-compiler'
       - '@openrouter/ai-sdk-provider'
-      - react
       - supports-color
-      - typescript
       - zod
 
-  '@intlayer/config@9.8.0(react@19.3.1)':
+  '@intlayer/config@9.9.3':
     dependencies:
-      '@intlayer/types': 9.8.0
+      '@intlayer/types': 9.9.3
       defu: 6.1.7
       dotenv: 18.0.10
       esbuild: 0.28.2
       json5: 2.2.3
       zod: 4.6.7
-    optionalDependencies:
-      react: 19.3.1
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
       - '@ai-sdk/amazon-bedrock'
@@ -6741,12 +6725,12 @@ snapshots:
       - '@ai-sdk/togetherai'
       - '@openrouter/ai-sdk-provider'
 
-  '@intlayer/core@9.8.0(react@19.3.1)':
+  '@intlayer/core@9.9.3(zod@4.4.3)':
     dependencies:
-      '@intlayer/api': 9.8.0(react@19.3.1)
-      '@intlayer/config': 9.8.0(react@19.3.1)
-      '@intlayer/dictionaries-entry': 9.8.0(react@19.3.1)
-      '@intlayer/types': 9.8.0
+      '@intlayer/api': 9.9.3(zod@4.4.3)
+      '@intlayer/config': 9.9.3
+      '@intlayer/dictionaries-entry': 9.9.3(zod@4.4.3)
+      '@intlayer/types': 9.9.3
       defu: 6.1.7
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
@@ -6764,12 +6748,12 @@ snapshots:
       - '@ai-sdk/openai-compatible'
       - '@ai-sdk/togetherai'
       - '@openrouter/ai-sdk-provider'
-      - react
+      - zod
 
-  '@intlayer/dictionaries-entry@9.8.0(react@19.3.1)':
+  '@intlayer/dictionaries-entry@9.9.3(zod@4.4.3)':
     dependencies:
-      '@intlayer/backend-contract': 9.8.0
-      '@intlayer/config': 9.8.0(react@19.3.1)
+      '@intlayer/backend-contract': 9.9.3(zod@4.4.3)
+      '@intlayer/config': 9.9.3
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
       - '@ai-sdk/amazon-bedrock'
@@ -6786,14 +6770,14 @@ snapshots:
       - '@ai-sdk/openai-compatible'
       - '@ai-sdk/togetherai'
       - '@openrouter/ai-sdk-provider'
-      - react
+      - zod
 
-  '@intlayer/editor@9.8.0(react@19.3.1)':
+  '@intlayer/editor@9.9.3(zod@4.4.3)':
     dependencies:
-      '@intlayer/config': 9.8.0(react@19.3.1)
-      '@intlayer/core': 9.8.0(react@19.3.1)
-      '@intlayer/dictionaries-entry': 9.8.0(react@19.3.1)
-      '@intlayer/types': 9.8.0
+      '@intlayer/config': 9.9.3
+      '@intlayer/core': 9.9.3(zod@4.4.3)
+      '@intlayer/dictionaries-entry': 9.9.3(zod@4.4.3)
+      '@intlayer/types': 9.9.3
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
       - '@ai-sdk/amazon-bedrock'
@@ -6810,23 +6794,22 @@ snapshots:
       - '@ai-sdk/openai-compatible'
       - '@ai-sdk/togetherai'
       - '@openrouter/ai-sdk-provider'
-      - react
+      - zod
 
-  '@intlayer/engine@9.8.0(@intlayer/babel@9.8.0(react@19.3.1)(typescript@6.0.3)(zod@4.4.3))(react@19.3.1)(typescript@6.0.3)(zod@4.4.3)':
+  '@intlayer/engine@9.9.3(@intlayer/babel@9.9.3(zod@4.4.3))(zod@4.4.3)':
     dependencies:
-      '@intlayer/api': 9.8.0(react@19.3.1)
-      '@intlayer/config': 9.8.0(react@19.3.1)
-      '@intlayer/core': 9.8.0(react@19.3.1)
-      '@intlayer/dictionaries-entry': 9.8.0(react@19.3.1)
-      '@intlayer/types': 9.8.0
+      '@intlayer/api': 9.9.3(zod@4.4.3)
+      '@intlayer/config': 9.9.3
+      '@intlayer/core': 9.9.3(zod@4.4.3)
+      '@intlayer/dictionaries-entry': 9.9.3(zod@4.4.3)
+      '@intlayer/types': 9.9.3
       '@parcel/watcher': 2.6.0
       defu: 6.1.7
       fast-glob: 3.3.3
-      recast: 0.24.0
-      simple-git: 4.0.2
-      zod-to-ts: 2.1.0(typescript@6.0.3)(zod@4.4.3)
+      recast: 0.24.3
+      simple-git: 4.1.0
     optionalDependencies:
-      '@intlayer/babel': 9.8.0(react@19.3.1)(typescript@6.0.3)(zod@4.4.3)
+      '@intlayer/babel': 9.9.3(zod@4.4.3)
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
       - '@ai-sdk/amazon-bedrock'
@@ -6843,12 +6826,10 @@ snapshots:
       - '@ai-sdk/openai-compatible'
       - '@ai-sdk/togetherai'
       - '@openrouter/ai-sdk-provider'
-      - react
       - supports-color
-      - typescript
       - zod
 
-  '@intlayer/types@9.8.0': {}
+  '@intlayer/types@9.9.3': {}
 
   '@isaacs/cliui@8.0.2':
     dependencies:
@@ -7365,7 +7346,7 @@ snapshots:
 
   '@simple-git/args-pathspec@1.0.4': {}
 
-  '@simple-git/argv-parser@2.0.1':
+  '@simple-git/argv-parser@3.0.0':
     dependencies:
       '@simple-git/args-pathspec': 1.0.4
 
@@ -7824,6 +7805,8 @@ snapshots:
     dependencies:
       '@types/deep-eql': 4.0.2
       assertion-error: 2.0.1
+
+  '@types/convert-source-map@2.0.3': {}
 
   '@types/deep-eql@4.0.2': {}
 
@@ -9285,12 +9268,12 @@ snapshots:
       hasown: 2.0.3
       side-channel: 1.1.0
 
-  intlayer@9.8.0(react@19.3.1)(typescript@6.0.3)(zod@4.4.3):
+  intlayer@9.9.3(zod@4.4.3):
     dependencies:
-      '@intlayer/cli': 9.8.0(react@19.3.1)(typescript@6.0.3)(zod@4.4.3)
-      '@intlayer/config': 9.8.0(react@19.3.1)
-      '@intlayer/core': 9.8.0(react@19.3.1)
-      '@intlayer/types': 9.8.0
+      '@intlayer/cli': 9.9.3(zod@4.4.3)
+      '@intlayer/config': 9.9.3
+      '@intlayer/core': 9.9.3(zod@4.4.3)
+      '@intlayer/types': 9.9.3
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
       - '@ai-sdk/amazon-bedrock'
@@ -9310,9 +9293,7 @@ snapshots:
       - '@intlayer/svelte-compiler'
       - '@intlayer/vue-compiler'
       - '@openrouter/ai-sdk-provider'
-      - react
       - supports-color
-      - typescript
       - zod
 
   ip-address@10.1.0: {}
@@ -9517,7 +9498,7 @@ snapshots:
 
   js-cookie@3.0.8: {}
 
-  js-tokens@10.0.0: {}
+  js-tokens@10.0.2: {}
 
   js-tokens@4.0.0: {}
 
@@ -10223,18 +10204,18 @@ snapshots:
       react: 19.3.1
       scheduler: 0.28.0
 
-  react-intlayer@9.8.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-intlayer@9.9.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.4.3):
     dependencies:
-      '@intlayer/api': 9.8.0(react@19.3.1)
-      '@intlayer/config': 9.8.0(react@19.3.1)
-      '@intlayer/core': 9.8.0(react@19.3.1)
-      '@intlayer/dictionaries-entry': 9.8.0(react@19.3.1)
-      '@intlayer/editor': 9.8.0(react@19.3.1)
-      '@intlayer/types': 9.8.0
+      '@intlayer/api': 9.9.3(zod@4.4.3)
+      '@intlayer/config': 9.9.3
+      '@intlayer/core': 9.9.3(zod@4.4.3)
+      '@intlayer/dictionaries-entry': 9.9.3(zod@4.4.3)
+      '@intlayer/editor': 9.9.3(zod@4.4.3)
+      '@intlayer/types': 9.9.3
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
-      '@intlayer/analytics': 9.8.0(react@19.3.1)
+      '@intlayer/analytics': 9.9.3(zod@4.4.3)
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
       - '@ai-sdk/amazon-bedrock'
@@ -10251,6 +10232,7 @@ snapshots:
       - '@ai-sdk/openai-compatible'
       - '@ai-sdk/togetherai'
       - '@openrouter/ai-sdk-provider'
+      - zod
 
   react-is@16.13.1: {}
 
@@ -10260,7 +10242,7 @@ snapshots:
 
   readdirp@5.1.1: {}
 
-  recast@0.24.0:
+  recast@0.24.3:
     dependencies:
       ast-types: 0.16.3
       esprima: 4.0.1
@@ -10517,12 +10499,12 @@ snapshots:
 
   signal-exit@4.1.0: {}
 
-  simple-git@4.0.2:
+  simple-git@4.1.0:
     dependencies:
       '@kwsites/file-exists': 1.1.1
       '@kwsites/promise-deferred': 1.1.1
       '@simple-git/args-pathspec': 1.0.4
-      '@simple-git/argv-parser': 2.0.1
+      '@simple-git/argv-parser': 3.0.0
       debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
@@ -10934,14 +10916,14 @@ snapshots:
 
   verkit@0.5.0: {}
 
-  vite-intlayer@9.8.0(@babel/core@7.29.16)(react@19.3.1)(typescript@6.0.3)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.22.4))(zod@4.4.3):
+  vite-intlayer@9.9.3(@babel/core@7.29.16)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.22.4))(zod@4.4.3):
     dependencies:
-      '@intlayer/babel': 9.8.0(react@19.3.1)(typescript@6.0.3)(zod@4.4.3)
-      '@intlayer/config': 9.8.0(react@19.3.1)
-      '@intlayer/core': 9.8.0(react@19.3.1)
-      '@intlayer/dictionaries-entry': 9.8.0(react@19.3.1)
-      '@intlayer/engine': 9.8.0(@intlayer/babel@9.8.0(react@19.3.1)(typescript@6.0.3)(zod@4.4.3))(react@19.3.1)(typescript@6.0.3)(zod@4.4.3)
-      '@intlayer/types': 9.8.0
+      '@intlayer/babel': 9.9.3(zod@4.4.3)
+      '@intlayer/config': 9.9.3
+      '@intlayer/core': 9.9.3(zod@4.4.3)
+      '@intlayer/dictionaries-entry': 9.9.3(zod@4.4.3)
+      '@intlayer/engine': 9.9.3(@intlayer/babel@9.9.3(zod@4.4.3))(zod@4.4.3)
+      '@intlayer/types': 9.9.3
       vite: 8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.22.4)
     optionalDependencies:
       '@babel/core': 7.29.16
@@ -10961,9 +10943,7 @@ snapshots:
       - '@ai-sdk/openai-compatible'
       - '@ai-sdk/togetherai'
       - '@openrouter/ai-sdk-provider'
-      - react
       - supports-color
-      - typescript
       - zod
 
   vite-plugin-pwa@2.0.0(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.22.4))(workbox-build@7.4.0(@types/babel__core@7.20.5))(workbox-window@7.4.1):
@@ -11268,11 +11248,6 @@ snapshots:
   zod-to-json-schema@3.25.2(zod@4.3.6):
     dependencies:
       zod: 4.3.6
-
-  zod-to-ts@2.1.0(typescript@6.0.3)(zod@4.4.3):
-    dependencies:
-      typescript: 6.0.3
-      zod: 4.4.3
 
   zod@3.25.76: {}
 
