@@ -69,8 +69,8 @@ importers:
         specifier: 5.8.3
         version: 5.8.3
       intlayer:
-        specifier: 9.12.0
-        version: 9.12.0(zod@4.4.3)
+        specifier: 9.13.0
+        version: 9.13.0(zod@4.4.3)
       lucide-react:
         specifier: 1.17.0
         version: 1.17.0(react@19.3.1)
@@ -84,8 +84,8 @@ importers:
         specifier: 19.3.1
         version: 19.3.1(react@19.3.1)
       react-intlayer:
-        specifier: 9.12.0
-        version: 9.12.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.4.3)
+        specifier: 9.13.0
+        version: 9.13.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.4.3)
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -145,8 +145,8 @@ importers:
         specifier: 8.4.4
         version: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.22.4)
       vite-intlayer:
-        specifier: 9.12.0
-        version: 9.12.0(@babel/core@7.29.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.22.4))(zod@4.4.3)
+        specifier: 9.13.0
+        version: 9.13.0(@babel/core@7.29.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.22.4))(zod@4.4.3)
       vite-plugin-pwa:
         specifier: 2.0.0
         version: 2.0.0(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.22.4))(workbox-build@7.4.0(@types/babel__core@7.20.5))(workbox-window@7.4.1)
@@ -1211,28 +1211,28 @@ packages:
     resolution: {integrity: sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==}
     engines: {node: '>=18.18'}
 
-  '@intlayer/analytics@9.12.0':
-    resolution: {integrity: sha512-x1YnKLKDa6Ej+jl4W6nQYWybADVQochmJuAbK9cAlSejnRF/28zbuMcRd0u1JQLGACOLeJAxeKE+uIkDxMRWtg==}
+  '@intlayer/analytics@9.13.0':
+    resolution: {integrity: sha512-2yPheLrFozaDC/KWmzGOJuNM5eleiCuH99rmm7pkxq9RE52bNQge45h24CQNBAehgxvLe9RjyN+WFZ+qhZRbkw==}
     engines: {node: '>=14.18'}
 
-  '@intlayer/api@9.12.0':
-    resolution: {integrity: sha512-MHnrTQV24Gh6kaTKTh5h70LcWDLaRiHS22jkQWeaSwGFODkfGM6u/Imsjph+z3DWqMATI4YmhQQGBAAGGwq7PQ==}
+  '@intlayer/api@9.13.0':
+    resolution: {integrity: sha512-U8KsaMp1yinAICNOp73gG1q9JTvy+aA4WdYDsxt174tXfhlhklsM06Imqk2n9bgfd4ALoqRNk4D7RERS15ummA==}
     engines: {node: '>=14.18'}
 
-  '@intlayer/babel@9.12.0':
-    resolution: {integrity: sha512-1QFz0parbQ6+DxEqZc61EY2q0frAUimD5MAeT/RrutYs+mI4aZ5IsnbhmM4OogZsYDuW0ptwDg2DMPXVJgNxNg==}
+  '@intlayer/babel@9.13.0':
+    resolution: {integrity: sha512-t8yRpdGmV++K1uGz5GsW8KKAymwj75OTfg3i9FW6nye8kmj0pSQ/TGIF3m7cvvRHvFfVcI+u6CRnHH1+Oc0UWw==}
     engines: {node: '>=14.18'}
     peerDependencies:
-      '@intlayer/svelte-compiler': 9.12.0
-      '@intlayer/vue-compiler': 9.12.0
+      '@intlayer/svelte-compiler': 9.13.0
+      '@intlayer/vue-compiler': 9.13.0
     peerDependenciesMeta:
       '@intlayer/svelte-compiler':
         optional: true
       '@intlayer/vue-compiler':
         optional: true
 
-  '@intlayer/backend-contract@9.12.0':
-    resolution: {integrity: sha512-ktcD61RJtUXi9G3b0MrcNxWj33sTT8Sjkymto3Cw9B7tyQYqhjXfJ7uwTp8Bwj1if/+WMVu+zir+RXyakLs9Xw==}
+  '@intlayer/backend-contract@9.13.0':
+    resolution: {integrity: sha512-9AL/cNoF3/WXUR/5buXmsUgMjZCOzzUbWyKPmd1QVvZb+aY3kxRBjdTNeaJnLU7yPJ8z0WynKxTyzuMuvka+IQ==}
     engines: {node: '>=14.18'}
     peerDependencies:
       zod: ^4.0.0
@@ -1240,41 +1240,41 @@ packages:
       zod:
         optional: true
 
-  '@intlayer/cli@9.12.0':
-    resolution: {integrity: sha512-fAa5mSgRHGMmCVMn7aJndduCx/lwe16mTwpJHWvmHS5uwgJ8bGPONM0opLFj5whAAsjwoShyVSHtQcI4BlPVWw==}
+  '@intlayer/cli@9.13.0':
+    resolution: {integrity: sha512-aend4YBNcXUiUGiElfjfiJ0P7vuuXr74RjB/edp5Qf367WHoC/Ho/QAVlkRQBH/gXslNQvATMO/O7HYJv4H0Bw==}
     peerDependencies:
-      '@intlayer/ai': 9.12.0
+      '@intlayer/ai': 9.13.0
     peerDependenciesMeta:
       '@intlayer/ai':
         optional: true
 
-  '@intlayer/config@9.12.0':
-    resolution: {integrity: sha512-NYSKPRBLeJ6tgq+Sj/XrdFApIb85DUeGzz4vuAjNjN9h4/37yyN2NKlmOUbvLPeduRdhNVRVTkICyfyyuAALcA==}
+  '@intlayer/config@9.13.0':
+    resolution: {integrity: sha512-RqVXIpFBGlpTK87cqpLnjS9IU2OgW16Oc6bZE8DZ9APRG8CO2bbzfqllV8QmpLHAEQj2bLf+U6q90yr700iNBw==}
     engines: {node: '>=14.18'}
 
-  '@intlayer/core@9.12.0':
-    resolution: {integrity: sha512-IvSc90sEJIiA12+1OhI0PNwI6kwRtAVihYwsOo7Tmy4mjI2Ox2utqv/5PStHUfSfuLyWxi67Kyy1sLmEIfNCsQ==}
+  '@intlayer/core@9.13.0':
+    resolution: {integrity: sha512-crRRd5SI+9ak7Y6TI+VgxAoWMwol5ML/OR7Zkx7lqhverk4ob3Vl2oo56UUJJDmGnSmOks5f2OPgaR0fJ1AGKA==}
     engines: {node: '>=14.18'}
 
-  '@intlayer/dictionaries-entry@9.12.0':
-    resolution: {integrity: sha512-DdvdhGwsl5saDeN7XHi89kgZdrgL7ZHi2kjRtKiAshI3I9XMtHAkyB1yWAkbjCsozK3iK9JrtkqNkikHQXJsjQ==}
+  '@intlayer/dictionaries-entry@9.13.0':
+    resolution: {integrity: sha512-6UXG41oTqCIwtGzly00S5kHYUss6xQ531l0kaPYd8QgJXsJM3BbEfJL60xnYvXCeCooOicVR0MTArx8BFYTQ9w==}
     engines: {node: '>=14.18'}
 
-  '@intlayer/editor@9.12.0':
-    resolution: {integrity: sha512-Oa4snXS55IGdyxfrt563wYxdKWcxBX0DdhGBCfVnESnzw241fDUG3d3ZDG5Pgl4FDHBciD6m99yYifrQ/rr5hg==}
+  '@intlayer/editor@9.13.0':
+    resolution: {integrity: sha512-xxTGuMo/mpYtLfiJmSP1g3TKBbIbMD4IMDi2wPGxu16m7QivdkmneAfZfa42d3zCdaRAEmK9wkyvWCvFf51CUg==}
     engines: {node: '>=14.18'}
 
-  '@intlayer/engine@9.12.0':
-    resolution: {integrity: sha512-uGGBVlVnU+/oMFaDpVNpxJqjhHXSz4dInk8ks1Ff4qr4oU4Cs4wJenrEi49RBXrz2cr/H/l9elqgxY6jBrY4uQ==}
+  '@intlayer/engine@9.13.0':
+    resolution: {integrity: sha512-EBLAxJ6gLh1h8uBl8GCXy74aw1ZET1J9TIgbsA728wowPixqvAipkqDgB/f22DeCZj9752wVuUHg6BFASDXvBQ==}
     engines: {node: '>=14.18'}
     peerDependencies:
-      '@intlayer/babel': 9.12.0
+      '@intlayer/babel': 9.13.0
     peerDependenciesMeta:
       '@intlayer/babel':
         optional: true
 
-  '@intlayer/types@9.12.0':
-    resolution: {integrity: sha512-TfAaxs0y/hK0zc3q6zXA0YVO9ndpLiQCfkb3ThAF/qlME03mICuGrj3ajeKnuUturv12zhDif7W2sE2YcQ0/Vg==}
+  '@intlayer/types@9.13.0':
+    resolution: {integrity: sha512-F1HtLHUsxN1D3FOotoLWMRJxwePHYP+BmedjO4bR39vkymyNcL8Hu6KL+7XJB6G3/rpUQGRYqr/p2b6Grv12Jw==}
     engines: {node: '>=14.18'}
     peerDependencies:
       '@ai-sdk/alibaba': '*'
@@ -3378,8 +3378,8 @@ packages:
     resolution: {integrity: sha512-70QWGkr4snxr0OXLRWsFLeRBIRPuQOvt4s8QYjmUlmlkyTZkRqS7EDVRZtzU3TiyDbXSzaOeF0XUKy8PchzukQ==}
     engines: {node: '>=18.0.0'}
 
-  eventsource-parser@4.1.3:
-    resolution: {integrity: sha512-jZVIVilXZfAx6H20ZKKEj5dabbpD9ETmMj3uHsjMmgBzBHB6tsHrmdWB4mAiy3amtN6MOoVkfXRQu4wf1n88Rw==}
+  eventsource-parser@4.1.4:
+    resolution: {integrity: sha512-oBat9MkUJyVGLgg5EKCanCi0biP4cLLVkTHJz5hkvbjNeaYsGrg7avIlq1s0HzK8CvQgmWIjUzD5rG6JvleTIQ==}
     engines: {node: '>=22.12'}
 
   eventsource@3.0.7:
@@ -3453,8 +3453,8 @@ packages:
   fast-wrap-ansi@0.2.4:
     resolution: {integrity: sha512-JOeD2reFcbgF7Qz7OXH6wZ+BQUGGJYvMBjYl6wGJHhAe2sLahOawXXMYdoV37pGZnjp/RY5d5XFijOgO20CWMw==}
 
-  fastq@1.20.3:
-    resolution: {integrity: sha512-XKv5nnLs6nLF71NgiKJLIZFLkPyIEuOselLG7ujZnGrRfQK8HpvY+WqKhAJUAdLomwVHErVS4LfxFlPq0/FTAw==}
+  fastq@1.20.5:
+    resolution: {integrity: sha512-+dv5giXJKX0KDuv811PTv40wzmuwvan6gane0VJdtiThfHRFUzPIKp+Q9e1kT/oanUDCgj7ppIp8X2E2JWt8KQ==}
 
   fd-slicer@1.1.0:
     resolution: {integrity: sha512-cE1qsB/VwyQozZ+q1dGxR8LBYNZeofhEdUNGSMbQD3Gw2lAzX9Zb3uIU6Ebc/Fmyjo9AWWfnn0AUCHqtevs/8g==}
@@ -3731,8 +3731,8 @@ packages:
     resolution: {integrity: sha512-4gd7VpWNQNB4UKKCFFVcp1AVv+FMOgs9NKzjHKusc8jTMhd5eL1NqQqOpE0KzMds804/yHlglp3uxgluOqAPLw==}
     engines: {node: '>= 0.4'}
 
-  intlayer@9.12.0:
-    resolution: {integrity: sha512-2Sjvtk+0UwS+xxSwKoh/tlIzYynQgw5qn6u3g/QG5CRT4DYVHvAf0UI0kQEbzWjdLeMafdq3GQ2SsSyrRlUJ7A==}
+  intlayer@9.13.0:
+    resolution: {integrity: sha512-d2qxyeaPjsu2yZ931CdZEqsjI5UVlVQZB63LmRpOFI+tRNNcTDBbuZszjK/eMwb0CoNxcjD2r2HtHsTQkAe4Xw==}
     engines: {node: '>=14.18'}
     hasBin: true
 
@@ -4165,8 +4165,8 @@ packages:
   magic-string@1.4.5:
     resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
 
-  magic-string@1.5.1:
-    resolution: {integrity: sha512-moag5MKy0yEu7j9XCuhob2sKCCnflNEAS3hIDi1Pra8zmU+V+A2rLXYzIvibdYWyAXW6ZPhYBMcgGsweR+uEWA==}
+  magic-string@1.5.3:
+    resolution: {integrity: sha512-0sEF9Kk18C0lziFk/Dkn8b3q4pCSNp19gNJeWY1FfjMFAjIgq/PgGCq9qzwoTRSVNRkR+lNG0lM7wnsncgmB1w==}
 
   marky@1.3.0:
     resolution: {integrity: sha512-ocnPZQLNpvbedwTy9kNrQEsknEfgvcLMvOtz3sFeWApDq1MXH1TqkCIx58xlpESsfwQOnuBO9beyQuNGzVvuhQ==}
@@ -4567,8 +4567,8 @@ packages:
     peerDependencies:
       react: ^19.3.1
 
-  react-intlayer@9.12.0:
-    resolution: {integrity: sha512-8tr+8Oma3IEHfALFdew9dL3iyiMfYAicAlXtWCaR9GFeiRx0OOz9+kgqg50efKHsby17nCeGH9RBGS9lsr8DqA==}
+  react-intlayer@9.13.0:
+    resolution: {integrity: sha512-ACFKomPizQBv7vRI/Le+mudeEyrVuzsjzoza67dwK0IpbGps/6zgTFQg/taCn8BELzibzetLrUAFPAECDl0EkA==}
     engines: {node: '>=14.18'}
     peerDependencies:
       react: '>=16.8.0'
@@ -5238,13 +5238,13 @@ packages:
     resolution: {integrity: sha512-u4J1hr6Y+C/hit34GwL3eIcUf3wngT8TlYUjK7tk0jxydKLAq3sYvifjdTDA6U3KCKRcQCQDGf/srjxfZF3l7g==}
     engines: {node: '>=18.12.0'}
 
-  vite-intlayer@9.12.0:
-    resolution: {integrity: sha512-/EbGUck3Ilq8Vgf3rHovkOvZzfZ81AtPd1/nujFvi6e+jrk/RFHka1RxgEkZT39PdNe5LH+DrRiOqNFekrBnwQ==}
+  vite-intlayer@9.13.0:
+    resolution: {integrity: sha512-I6qy8Yrpxl5XE88dqMiOFUqLlaCilatq/yExozJFWmZ5Ucf2UtB0ETL3yNASXbJXpM/IitRt1K2+d4wjtJjxIw==}
     engines: {node: '>=14.18'}
     peerDependencies:
       '@babel/core': '>=6.0.0'
-      '@intlayer/svelte-compiler': 9.12.0
-      '@intlayer/vue-compiler': 9.12.0
+      '@intlayer/svelte-compiler': 9.13.0
+      '@intlayer/vue-compiler': 9.13.0
       h3: '>=1.0.0'
       vite: '>=4.0.0'
     peerDependenciesMeta:
@@ -6592,11 +6592,11 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
-  '@intlayer/analytics@9.12.0(zod@4.4.3)':
+  '@intlayer/analytics@9.13.0(zod@4.4.3)':
     dependencies:
-      '@intlayer/config': 9.12.0
-      '@intlayer/core': 9.12.0(zod@4.4.3)
-      '@intlayer/types': 9.12.0
+      '@intlayer/config': 9.13.0
+      '@intlayer/core': 9.13.0(zod@4.4.3)
+      '@intlayer/types': 9.13.0
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
       - '@ai-sdk/amazon-bedrock'
@@ -6616,11 +6616,11 @@ snapshots:
       - zod
     optional: true
 
-  '@intlayer/api@9.12.0(zod@4.4.3)':
+  '@intlayer/api@9.13.0(zod@4.4.3)':
     dependencies:
-      '@intlayer/backend-contract': 9.12.0(zod@4.4.3)
-      '@intlayer/config': 9.12.0
-      '@intlayer/types': 9.12.0
+      '@intlayer/backend-contract': 9.13.0(zod@4.4.3)
+      '@intlayer/config': 9.13.0
+      '@intlayer/types': 9.13.0
       defu: 6.1.7
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
@@ -6640,7 +6640,7 @@ snapshots:
       - '@openrouter/ai-sdk-provider'
       - zod
 
-  '@intlayer/babel@9.12.0(zod@4.4.3)':
+  '@intlayer/babel@9.13.0(zod@4.4.3)':
     dependencies:
       '@babel/core': 8.1.7
       '@babel/generator': 8.1.7
@@ -6648,11 +6648,11 @@ snapshots:
       '@babel/plugin-syntax-jsx': 8.1.5(@babel/core@8.1.7)
       '@babel/traverse': 8.1.7
       '@babel/types': 8.1.6
-      '@intlayer/config': 9.12.0
-      '@intlayer/core': 9.12.0(zod@4.4.3)
-      '@intlayer/dictionaries-entry': 9.12.0(zod@4.4.3)
-      '@intlayer/engine': 9.12.0(@intlayer/babel@9.12.0(zod@4.4.3))(zod@4.4.3)
-      '@intlayer/types': 9.12.0
+      '@intlayer/config': 9.13.0
+      '@intlayer/core': 9.13.0(zod@4.4.3)
+      '@intlayer/dictionaries-entry': 9.13.0(zod@4.4.3)
+      '@intlayer/engine': 9.13.0(@intlayer/babel@9.13.0(zod@4.4.3))(zod@4.4.3)
+      '@intlayer/types': 9.13.0
       magic-string: 1.4.5
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
@@ -6673,9 +6673,9 @@ snapshots:
       - supports-color
       - zod
 
-  '@intlayer/backend-contract@9.12.0(zod@4.4.3)':
+  '@intlayer/backend-contract@9.13.0(zod@4.4.3)':
     dependencies:
-      '@intlayer/types': 9.12.0
+      '@intlayer/types': 9.13.0
     optionalDependencies:
       zod: 4.4.3
     transitivePeerDependencies:
@@ -6695,16 +6695,16 @@ snapshots:
       - '@ai-sdk/togetherai'
       - '@openrouter/ai-sdk-provider'
 
-  '@intlayer/cli@9.12.0(zod@4.4.3)':
+  '@intlayer/cli@9.13.0(zod@4.4.3)':
     dependencies:
       '@clack/prompts': 1.9.0
-      '@intlayer/api': 9.12.0(zod@4.4.3)
-      '@intlayer/babel': 9.12.0(zod@4.4.3)
-      '@intlayer/config': 9.12.0
-      '@intlayer/core': 9.12.0(zod@4.4.3)
-      '@intlayer/dictionaries-entry': 9.12.0(zod@4.4.3)
-      '@intlayer/engine': 9.12.0(@intlayer/babel@9.12.0(zod@4.4.3))(zod@4.4.3)
-      '@intlayer/types': 9.12.0
+      '@intlayer/api': 9.13.0(zod@4.4.3)
+      '@intlayer/babel': 9.13.0(zod@4.4.3)
+      '@intlayer/config': 9.13.0
+      '@intlayer/core': 9.13.0(zod@4.4.3)
+      '@intlayer/dictionaries-entry': 9.13.0(zod@4.4.3)
+      '@intlayer/engine': 9.13.0(@intlayer/babel@9.13.0(zod@4.4.3))(zod@4.4.3)
+      '@intlayer/types': 9.13.0
       commander: 15.1.0
       enquirer: 2.4.1
       eventsource: 5.1.7
@@ -6730,9 +6730,9 @@ snapshots:
       - supports-color
       - zod
 
-  '@intlayer/config@9.12.0':
+  '@intlayer/config@9.13.0':
     dependencies:
-      '@intlayer/types': 9.12.0
+      '@intlayer/types': 9.13.0
       defu: 6.1.7
       dotenv: 18.0.10
       esbuild: 0.28.2
@@ -6755,12 +6755,12 @@ snapshots:
       - '@ai-sdk/togetherai'
       - '@openrouter/ai-sdk-provider'
 
-  '@intlayer/core@9.12.0(zod@4.4.3)':
+  '@intlayer/core@9.13.0(zod@4.4.3)':
     dependencies:
-      '@intlayer/api': 9.12.0(zod@4.4.3)
-      '@intlayer/config': 9.12.0
-      '@intlayer/dictionaries-entry': 9.12.0(zod@4.4.3)
-      '@intlayer/types': 9.12.0
+      '@intlayer/api': 9.13.0(zod@4.4.3)
+      '@intlayer/config': 9.13.0
+      '@intlayer/dictionaries-entry': 9.13.0(zod@4.4.3)
+      '@intlayer/types': 9.13.0
       defu: 6.1.7
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
@@ -6780,10 +6780,10 @@ snapshots:
       - '@openrouter/ai-sdk-provider'
       - zod
 
-  '@intlayer/dictionaries-entry@9.12.0(zod@4.4.3)':
+  '@intlayer/dictionaries-entry@9.13.0(zod@4.4.3)':
     dependencies:
-      '@intlayer/backend-contract': 9.12.0(zod@4.4.3)
-      '@intlayer/config': 9.12.0
+      '@intlayer/backend-contract': 9.13.0(zod@4.4.3)
+      '@intlayer/config': 9.13.0
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
       - '@ai-sdk/amazon-bedrock'
@@ -6802,12 +6802,12 @@ snapshots:
       - '@openrouter/ai-sdk-provider'
       - zod
 
-  '@intlayer/editor@9.12.0(zod@4.4.3)':
+  '@intlayer/editor@9.13.0(zod@4.4.3)':
     dependencies:
-      '@intlayer/config': 9.12.0
-      '@intlayer/core': 9.12.0(zod@4.4.3)
-      '@intlayer/dictionaries-entry': 9.12.0(zod@4.4.3)
-      '@intlayer/types': 9.12.0
+      '@intlayer/config': 9.13.0
+      '@intlayer/core': 9.13.0(zod@4.4.3)
+      '@intlayer/dictionaries-entry': 9.13.0(zod@4.4.3)
+      '@intlayer/types': 9.13.0
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
       - '@ai-sdk/amazon-bedrock'
@@ -6826,20 +6826,20 @@ snapshots:
       - '@openrouter/ai-sdk-provider'
       - zod
 
-  '@intlayer/engine@9.12.0(@intlayer/babel@9.12.0(zod@4.4.3))(zod@4.4.3)':
+  '@intlayer/engine@9.13.0(@intlayer/babel@9.13.0(zod@4.4.3))(zod@4.4.3)':
     dependencies:
-      '@intlayer/api': 9.12.0(zod@4.4.3)
-      '@intlayer/config': 9.12.0
-      '@intlayer/core': 9.12.0(zod@4.4.3)
-      '@intlayer/dictionaries-entry': 9.12.0(zod@4.4.3)
-      '@intlayer/types': 9.12.0
+      '@intlayer/api': 9.13.0(zod@4.4.3)
+      '@intlayer/config': 9.13.0
+      '@intlayer/core': 9.13.0(zod@4.4.3)
+      '@intlayer/dictionaries-entry': 9.13.0(zod@4.4.3)
+      '@intlayer/types': 9.13.0
       '@parcel/watcher': 2.6.0
       defu: 6.1.7
       fast-glob: 3.3.3
       recast: 0.24.4
       simple-git: 4.3.0
     optionalDependencies:
-      '@intlayer/babel': 9.12.0(zod@4.4.3)
+      '@intlayer/babel': 9.13.0(zod@4.4.3)
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
       - '@ai-sdk/amazon-bedrock'
@@ -6859,7 +6859,7 @@ snapshots:
       - supports-color
       - zod
 
-  '@intlayer/types@9.12.0': {}
+  '@intlayer/types@9.13.0': {}
 
   '@isaacs/cliui@8.0.2':
     dependencies:
@@ -6967,7 +6967,7 @@ snapshots:
   '@nodelib/fs.walk@1.2.8':
     dependencies:
       '@nodelib/fs.scandir': 2.1.5
-      fastq: 1.20.3
+      fastq: 1.20.5
 
   '@one-ini/wasm@0.1.1': {}
 
@@ -7384,7 +7384,7 @@ snapshots:
       enhanced-resolve: 5.27.3
       jiti: 2.7.0
       lightningcss: 1.33.0
-      magic-string: 1.5.1
+      magic-string: 1.5.3
       source-map-js: 1.3.0
       tailwindcss: 4.3.5
 
@@ -7985,7 +7985,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
-      magic-string: 1.5.1
+      magic-string: 1.5.3
     optionalDependencies:
       vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.22.4)
 
@@ -8915,7 +8915,7 @@ snapshots:
 
   eventsource-parser@3.0.8: {}
 
-  eventsource-parser@4.1.3: {}
+  eventsource-parser@4.1.4: {}
 
   eventsource@3.0.7:
     dependencies:
@@ -8923,7 +8923,7 @@ snapshots:
 
   eventsource@5.1.7:
     dependencies:
-      eventsource-parser: 4.1.3
+      eventsource-parser: 4.1.4
 
   expect-type@1.4.0: {}
 
@@ -9015,7 +9015,7 @@ snapshots:
     dependencies:
       fast-string-width: 3.0.2
 
-  fastq@1.20.3:
+  fastq@1.20.5:
     dependencies:
       reusify: 1.1.0
 
@@ -9323,12 +9323,12 @@ snapshots:
       hasown: 2.0.3
       side-channel: 1.1.0
 
-  intlayer@9.12.0(zod@4.4.3):
+  intlayer@9.13.0(zod@4.4.3):
     dependencies:
-      '@intlayer/cli': 9.12.0(zod@4.4.3)
-      '@intlayer/config': 9.12.0
-      '@intlayer/core': 9.12.0(zod@4.4.3)
-      '@intlayer/types': 9.12.0
+      '@intlayer/cli': 9.13.0(zod@4.4.3)
+      '@intlayer/config': 9.13.0
+      '@intlayer/core': 9.13.0(zod@4.4.3)
+      '@intlayer/types': 9.13.0
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
       - '@ai-sdk/amazon-bedrock'
@@ -9740,7 +9740,7 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  magic-string@1.5.1:
+  magic-string@1.5.3:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
@@ -10265,18 +10265,18 @@ snapshots:
       react: 19.3.1
       scheduler: 0.28.0
 
-  react-intlayer@9.12.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.4.3):
+  react-intlayer@9.13.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.4.3):
     dependencies:
-      '@intlayer/api': 9.12.0(zod@4.4.3)
-      '@intlayer/config': 9.12.0
-      '@intlayer/core': 9.12.0(zod@4.4.3)
-      '@intlayer/dictionaries-entry': 9.12.0(zod@4.4.3)
-      '@intlayer/editor': 9.12.0(zod@4.4.3)
-      '@intlayer/types': 9.12.0
+      '@intlayer/api': 9.13.0(zod@4.4.3)
+      '@intlayer/config': 9.13.0
+      '@intlayer/core': 9.13.0(zod@4.4.3)
+      '@intlayer/dictionaries-entry': 9.13.0(zod@4.4.3)
+      '@intlayer/editor': 9.13.0(zod@4.4.3)
+      '@intlayer/types': 9.13.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
-      '@intlayer/analytics': 9.12.0(zod@4.4.3)
+      '@intlayer/analytics': 9.13.0(zod@4.4.3)
     transitivePeerDependencies:
       - '@ai-sdk/alibaba'
       - '@ai-sdk/amazon-bedrock'
@@ -10960,14 +10960,14 @@ snapshots:
 
   verkit@0.5.0: {}
 
-  vite-intlayer@9.12.0(@babel/core@7.29.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.22.4))(zod@4.4.3):
+  vite-intlayer@9.13.0(@babel/core@7.29.21)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.22.4))(zod@4.4.3):
     dependencies:
-      '@intlayer/babel': 9.12.0(zod@4.4.3)
-      '@intlayer/config': 9.12.0
-      '@intlayer/core': 9.12.0(zod@4.4.3)
-      '@intlayer/dictionaries-entry': 9.12.0(zod@4.4.3)
-      '@intlayer/engine': 9.12.0(@intlayer/babel@9.12.0(zod@4.4.3))(zod@4.4.3)
-      '@intlayer/types': 9.12.0
+      '@intlayer/babel': 9.13.0(zod@4.4.3)
+      '@intlayer/config': 9.13.0
+      '@intlayer/core': 9.13.0(zod@4.4.3)
+      '@intlayer/dictionaries-entry': 9.13.0(zod@4.4.3)
+      '@intlayer/engine': 9.13.0(@intlayer/babel@9.13.0(zod@4.4.3))(zod@4.4.3)
+      '@intlayer/types': 9.13.0
       '@jridgewell/sourcemap-codec': 1.6.0
       magic-string: 1.4.5
       vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.22.4)
